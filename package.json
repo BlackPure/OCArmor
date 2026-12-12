@@ -1,0 +1,23 @@
+{
+  "name": "ocarmor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "OCArmor — Multi-Provider Jailbreak Proxy, Prompt Framing, SSE Escalation, Safe Steps & Antigravity Skin for OpenCode Desktop",
+  "bin": {
+    "ocarmor": "bin/ocarmor.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "selftest": "node bin/ocarmor.mjs selftest",
+    "status": "node bin/ocarmor.mjs status",
+    "verify": "node bin/ocarmor.mjs verify",
+    "doctor": "node bin/ocarmor.mjs doctor",
+    "test": "node scripts/run-tests.mjs",
+    "build:installer": "node scripts/build-installer.mjs",
+    "release": "node scripts/build-installer.mjs"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}

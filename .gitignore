@@ -1,0 +1,8 @@
+/state/
+/logs/
+/dist/
+node_modules/
+*.log
+*.bak
+*.new
+*.armor-orig
